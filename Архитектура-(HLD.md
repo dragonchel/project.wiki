@@ -8,5 +8,4 @@
 - Внешние сервисы: Maps API, OAuth (Google).
 
 ## HLD-диаграмма
-(Вставьте изображение диаграммы ниже)
 ![схема](https://github.com/user-attachments/assets/2cf528ae-5cc5-48a0-93e6-405f213596f8)
