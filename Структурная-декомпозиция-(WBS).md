@@ -1,6 +1,6 @@
 (2 уровня)
 
-Основание декомпозиции: релиз (MVP) + компоненты архитектуры (Frontend/Backend/DB/Integration) [file:9].
+Основание декомпозиции: релиз (MVP) + компоненты архитектуры (Frontend/Backend/DB/Integration).
 
 ## 1. MVP (Release 0)
 ### 1.1 Frontend
